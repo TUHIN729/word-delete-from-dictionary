@@ -1,0 +1,1 @@
+{"description":"Picks the one word to erase from the dictionary forever and writes it to /output/entry.txt — a make.fun bounty entry.","license":"MIT","main":"main.ts","name":"word-delete-from-dictionary","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
